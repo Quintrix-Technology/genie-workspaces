@@ -1,0 +1,20 @@
+# Pasta Shop
+
+**Owner ID:** `usr-235ad3bc6244`
+**Project Folder:** `users/usr-235ad3bc6244/pasta-shop`
+**Provisioned by:** Genie Autonomous AI Platform
+
+## Confirmed IEEE 830 Specifications
+
+- [FUNCTIONAL] [FR-001] Sticky Navigation Bar with Anchor Links (high): The system shall render a fixed (sticky) navigation bar at the top of the viewport that remains visible during scrolling. The bar must contain clickable text links that smoothly scroll the user to specific sections (Hero, Menu, Gallery, Location/Contact) without reloading the page.
+- [FUNCTIONAL] [FR-002] Hero Section with Prominent Call-to-Action (high): The primary landing area (Hero) shall display the shop's branding and a high-visibility 'Call Now' button. This button must be a direct link using the 'tel:' protocol to initiate a phone call to the configured shop mobile number when activated by desktop or mobile users.
+- [FUNCTIONAL] [FR-003] Interactive Map & Directions Embed (high): The system shall embed an interactive map component (e.g., Google Maps Lite or OpenStreetMap) displaying the exact geographical location of the pasta shop. The map must include a clear pin marker and a 'Get Directions' link that opens the user's preferred mapping application with the shop's address pre-filled.
+- [FUNCTIONAL] [FR-004] Digital Menu Showcase (high): The page shall include a 'Menu' section displaying a curated selection of pasta dishes. Each menu item entry shall include the dish name, a short description, and the price. The layout must be responsive, switching from a grid view on desktop to a stacked list view on mobile devices.
+- [FUNCTIONAL] [FR-005] Photo Gallery Carousel (medium): The system shall implement a lightweight image carousel or grid in the 'Gallery' section to showcase high-quality photos of the dishes and shop interior. The component must support basic interactivity (next/prev arrows or swipe gestures on mobile) and lazy-load images to ensure fast initial page load times.
+- [FUNCTIONAL] [FR-006] Contact & Business Information Footer (high): The bottom of the page shall contain a 'Contact' or 'Visit Us' section detailing the shop's physical address, phone number (clickable), email address (if available), and business operating hours (open/closed status).
+- [FUNCTIONAL] [FR-007] Smooth Scroll Interactions (medium): When a user clicks a navigation link or the 'Call Now' button, the browser shall utilize CSS 'scroll-behavior: smooth' or JavaScript smooth scrolling to navigate to the target section or trigger the action, providing a polished user experience.
+- [FUNCTIONAL] [FR-008] Mobile-First Responsive Design (high): The single-page layout shall be fully responsive. On viewports narrower than 768px, the navigation bar shall transform into a hamburger menu, the hero image shall stack below the headline, and touch targets (buttons/links) shall be at least 44px in height to ensure usability on mobile devices.
+- [NON_FUNCTIONAL] [NFR-001] Performance & Static Hosting (high): The application shall be completely static (HTML/CSS/JS) with no backend dependency. The initial page load (LCP) shall be under 1.5 seconds on 4G networks. Images must be optimized (WebP/AVIF) and total page weight should not exceed 1.5MB.
+- [NON_FUNCTIONAL] [NFR-002] Cross-Browser Compatibility (high): The website shall function correctly and render identically across all major modern browsers (Chrome, Safari, Edge, Firefox) on both desktop and mobile operating systems (iOS, Android).
+- [NON_FUNCTIONAL] [NFR-003] Accessibility (WCAG 2.1) (medium): The site shall meet basic accessibility standards. Color contrast for text must meet AA compliance. Image carousels must have 'alt' tags for screen readers, and focus states for navigation links must be clearly visible.
+- [NON_FUNCTIONAL] [NFR-004] SEO Optimization (medium): The HTML shall include semantic tags, proper meta tags (title, description, Open Graph) for local SEO, and a JSON-LD LocalBusiness schema to improve visibility in search engine local results.
