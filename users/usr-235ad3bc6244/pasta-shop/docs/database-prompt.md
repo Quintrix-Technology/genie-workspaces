@@ -39,8 +39,8 @@ CREATE TABLE IF NOT EXISTS profiles (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
--- Table for Feature: Single‑Page Static Website
-CREATE TABLE IF NOT EXISTS single_page_static_website (
+-- Table for Feature: [FR-001] Sticky Navigation Bar with Anchor Links
+CREATE TABLE IF NOT EXISTS fr_001_sticky_navigation_bar (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
     user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
@@ -54,12 +54,12 @@ CREATE TABLE IF NOT EXISTS single_page_static_website (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_single_page_static_website_project ON single_page_static_website(project_id);
-CREATE INDEX IF NOT EXISTS idx_single_page_static_website_status ON single_page_static_website(status);
-CREATE INDEX IF NOT EXISTS idx_single_page_static_website_created ON single_page_static_website(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_fr_001_sticky_navigation_bar_project ON fr_001_sticky_navigation_bar(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_001_sticky_navigation_bar_status ON fr_001_sticky_navigation_bar(status);
+CREATE INDEX IF NOT EXISTS idx_fr_001_sticky_navigation_bar_created ON fr_001_sticky_navigation_bar(created_at DESC);
 
--- Table for Feature: Display Phone Number
-CREATE TABLE IF NOT EXISTS display_phone_number (
+-- Table for Feature: [FR-002] Hero Section with Prominent Call-to-Action
+CREATE TABLE IF NOT EXISTS fr_002_hero_section_with_pro (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
     user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
@@ -73,12 +73,12 @@ CREATE TABLE IF NOT EXISTS display_phone_number (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_display_phone_number_project ON display_phone_number(project_id);
-CREATE INDEX IF NOT EXISTS idx_display_phone_number_status ON display_phone_number(status);
-CREATE INDEX IF NOT EXISTS idx_display_phone_number_created ON display_phone_number(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_fr_002_hero_section_with_pro_project ON fr_002_hero_section_with_pro(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_002_hero_section_with_pro_status ON fr_002_hero_section_with_pro(status);
+CREATE INDEX IF NOT EXISTS idx_fr_002_hero_section_with_pro_created ON fr_002_hero_section_with_pro(created_at DESC);
 
--- Table for Feature: Call‑Now Button
-CREATE TABLE IF NOT EXISTS call_now_button (
+-- Table for Feature: [FR-003] Interactive Map & Directions Embed
+CREATE TABLE IF NOT EXISTS fr_003_interactive_map_direc (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
     user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
@@ -92,12 +92,12 @@ CREATE TABLE IF NOT EXISTS call_now_button (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_call_now_button_project ON call_now_button(project_id);
-CREATE INDEX IF NOT EXISTS idx_call_now_button_status ON call_now_button(status);
-CREATE INDEX IF NOT EXISTS idx_call_now_button_created ON call_now_button(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_fr_003_interactive_map_direc_project ON fr_003_interactive_map_direc(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_003_interactive_map_direc_status ON fr_003_interactive_map_direc(status);
+CREATE INDEX IF NOT EXISTS idx_fr_003_interactive_map_direc_created ON fr_003_interactive_map_direc(created_at DESC);
 
--- Table for Feature: Embedded Directions Map
-CREATE TABLE IF NOT EXISTS embedded_directions_map (
+-- Table for Feature: [FR-004] Digital Menu Showcase
+CREATE TABLE IF NOT EXISTS fr_004_digital_menu_showcase (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
     user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
@@ -111,12 +111,12 @@ CREATE TABLE IF NOT EXISTS embedded_directions_map (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_embedded_directions_map_project ON embedded_directions_map(project_id);
-CREATE INDEX IF NOT EXISTS idx_embedded_directions_map_status ON embedded_directions_map(status);
-CREATE INDEX IF NOT EXISTS idx_embedded_directions_map_created ON embedded_directions_map(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_fr_004_digital_menu_showcase_project ON fr_004_digital_menu_showcase(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_004_digital_menu_showcase_status ON fr_004_digital_menu_showcase(status);
+CREATE INDEX IF NOT EXISTS idx_fr_004_digital_menu_showcase_created ON fr_004_digital_menu_showcase(created_at DESC);
 
--- Table for Feature: Short Menu Section
-CREATE TABLE IF NOT EXISTS short_menu_section (
+-- Table for Feature: [FR-005] Photo Gallery Carousel
+CREATE TABLE IF NOT EXISTS fr_005_photo_gallery_carouse (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
     user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
@@ -130,12 +130,12 @@ CREATE TABLE IF NOT EXISTS short_menu_section (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_short_menu_section_project ON short_menu_section(project_id);
-CREATE INDEX IF NOT EXISTS idx_short_menu_section_status ON short_menu_section(status);
-CREATE INDEX IF NOT EXISTS idx_short_menu_section_created ON short_menu_section(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_fr_005_photo_gallery_carouse_project ON fr_005_photo_gallery_carouse(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_005_photo_gallery_carouse_status ON fr_005_photo_gallery_carouse(status);
+CREATE INDEX IF NOT EXISTS idx_fr_005_photo_gallery_carouse_created ON fr_005_photo_gallery_carouse(created_at DESC);
 
--- Table for Feature: Photo Gallery Carousel
-CREATE TABLE IF NOT EXISTS photo_gallery_carousel (
+-- Table for Feature: [FR-006] Contact & Business Information Footer
+CREATE TABLE IF NOT EXISTS fr_006_contact_business_info (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
     user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
@@ -149,12 +149,12 @@ CREATE TABLE IF NOT EXISTS photo_gallery_carousel (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_photo_gallery_carousel_project ON photo_gallery_carousel(project_id);
-CREATE INDEX IF NOT EXISTS idx_photo_gallery_carousel_status ON photo_gallery_carousel(status);
-CREATE INDEX IF NOT EXISTS idx_photo_gallery_carousel_created ON photo_gallery_carousel(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_fr_006_contact_business_info_project ON fr_006_contact_business_info(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_006_contact_business_info_status ON fr_006_contact_business_info(status);
+CREATE INDEX IF NOT EXISTS idx_fr_006_contact_business_info_created ON fr_006_contact_business_info(created_at DESC);
 
--- Table for Feature: Top Navigation Bar
-CREATE TABLE IF NOT EXISTS top_navigation_bar (
+-- Table for Feature: [FR-007] Smooth Scroll Interactions
+CREATE TABLE IF NOT EXISTS fr_007_smooth_scroll_interac (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
     user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
@@ -168,9 +168,28 @@ CREATE TABLE IF NOT EXISTS top_navigation_bar (
     updated_at TIMESTAMPTZ DEFAULT NOW()
 );
 
-CREATE INDEX IF NOT EXISTS idx_top_navigation_bar_project ON top_navigation_bar(project_id);
-CREATE INDEX IF NOT EXISTS idx_top_navigation_bar_status ON top_navigation_bar(status);
-CREATE INDEX IF NOT EXISTS idx_top_navigation_bar_created ON top_navigation_bar(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_fr_007_smooth_scroll_interac_project ON fr_007_smooth_scroll_interac(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_007_smooth_scroll_interac_status ON fr_007_smooth_scroll_interac(status);
+CREATE INDEX IF NOT EXISTS idx_fr_007_smooth_scroll_interac_created ON fr_007_smooth_scroll_interac(created_at DESC);
+
+-- Table for Feature: [FR-008] Mobile-First Responsive Design
+CREATE TABLE IF NOT EXISTS fr_008_mobile_first_responsi (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    project_id UUID REFERENCES projects(id) ON DELETE CASCADE,
+    user_id UUID REFERENCES profiles(id) ON DELETE SET NULL,
+    title VARCHAR(255) NOT NULL,
+    description TEXT,
+    status VARCHAR(50) DEFAULT 'active',
+    priority VARCHAR(20) DEFAULT 'medium',
+    metadata JSONB DEFAULT '{}'::jsonb,
+    is_deleted BOOLEAN DEFAULT FALSE,
+    created_at TIMESTAMPTZ DEFAULT NOW(),
+    updated_at TIMESTAMPTZ DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_fr_008_mobile_first_responsi_project ON fr_008_mobile_first_responsi(project_id);
+CREATE INDEX IF NOT EXISTS idx_fr_008_mobile_first_responsi_status ON fr_008_mobile_first_responsi(status);
+CREATE INDEX IF NOT EXISTS idx_fr_008_mobile_first_responsi_created ON fr_008_mobile_first_responsi(created_at DESC);
 
 ## 2. ROW LEVEL SECURITY (RLS) POLICIES
 ALTER TABLE projects ENABLE ROW LEVEL SECURITY;
